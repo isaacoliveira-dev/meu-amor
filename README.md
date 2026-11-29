@@ -1,19 +1,36 @@
-# 💜 Uma cartinha especial
+<div align="center">
 
-Pequeno projeto web desenvolvido como exercício de **HTML e CSS**, com uma experiência em formato de carta digital e navegação entre páginas.
+# 💜 Uma Cartinha Especial
+
+**Uma pequena experiência web feita com carinho**
+
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+
+</div>
+
+---
 
 ## 💌 Sobre o projeto
 
-A página apresenta uma mensagem de carinho, uma carta e uma pergunta especial. A navegação é feita por links entre arquivos HTML, com uma identidade visual em tons de roxo e rosa.
+Projeto pessoal de estudo que transforma uma mensagem especial em uma pequena experiência digital.
 
-O objetivo foi praticar a criação de uma experiência web simples, personalizada e agradável de acessar.
+A navegação passa por uma página inicial, uma carta e uma pergunta especial. O visual utiliza tons de roxo e rosa, com elementos decorativos e links entre as páginas.
 
-## 🛠️ Tecnologias utilizadas
+## 🎨 O que foi desenvolvido
 
-- **HTML5:** estrutura das páginas e navegação.
-- **CSS3:** cores, tipografia, layout, efeitos visuais e adaptação para telas menores.
+- Página inicial de apresentação.
+- Carta com mensagem personalizada.
+- Página com uma pergunta especial.
+- Navegação entre páginas HTML.
+- Estilização com gradientes, sombras, bordas arredondadas e animações CSS.
 
-## 📁 Estrutura do projeto
+## 🧰 Tecnologias
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+## 📁 Estrutura
 
 ```text
 meu-amor/
@@ -25,24 +42,23 @@ meu-amor/
 
 ## ▶️ Como visualizar
 
-1. Clone ou baixe este repositório.
-2. Mantenha os arquivos na mesma pasta.
-3. Abra `index.htm` em um navegador.
-4. Navegue pelos links para conhecer as outras páginas.
+1. Clone ou baixe o repositório.
+2. Mantenha todos os arquivos na mesma pasta.
+3. Abra `index.htm` no navegador.
+4. Siga os links para navegar pela experiência.
 
-## 📚 O que pratiquei
+## 📚 Aprendizados
 
-- Estruturação de múltiplas páginas HTML.
-- Navegação entre páginas locais.
-- Criação e reutilização de estilos CSS.
-- Gradientes, sombras, bordas arredondadas e animações.
-- Organização de conteúdo e apresentação visual.
+- Construção de páginas HTML conectadas.
+- Organização e reutilização de CSS.
+- Criação de layouts adaptáveis.
+- Uso de efeitos visuais e animações.
+- Atenção à experiência de navegação.
 
 ## 📌 Status
 
-Projeto pessoal de estudo. Pode ser aprimorado com novas interações e melhorias de acessibilidade e responsividade.
+<img src="https://img.shields.io/badge/Status-Projeto%20pessoal-blue?style=flat-square" />
 
 ## 👨‍💻 Autor
 
-**Isaac Oliveira Pizo**  
-Estudante do Ensino Médio integrado ao Técnico em Desenvolvimento de Sistemas.
+**Isaac Oliveira Pizo** · Estudante de Desenvolvimento de Sistemas
